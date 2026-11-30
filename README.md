@@ -1,3 +1,5 @@
+![Readyroom](docs/banner.svg)
+
 # Readyroom
 
 <p align="center">
